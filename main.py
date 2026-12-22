@@ -5,7 +5,9 @@ def run(ticket: str) -> dict:
     triage = triage_ticket(ticket)
     return route(ticket, triage)
 
-def main():
+def main() -> None:
+    inject_css()
+    st.title("🛠️ TriageFlow")
     ticket = input("Ticket> ").strip()
     if not ticket:
         return
