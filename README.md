@@ -75,6 +75,20 @@ triageflow/
 └── render.yaml
 ```
 
+### Run the evaluation set:
+
+```
+bash
+python run_samples.py
+```
+
+### Run the UI locally:
+
+```
+bash
+streamlit run app.py
+```
+
 ```
 | Metric | Result |
 |---|---|
