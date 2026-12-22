@@ -59,7 +59,7 @@ streamlit run app.py
 
 Project structure
 
-
+```
 triageflow/
 ├── app.py                 # Streamlit UI
 ├── main.py                # CLI entrypoint
@@ -73,5 +73,27 @@ triageflow/
 ├── tests/sample_tickets.json
 ├── requirements.txt
 └── render.yaml
+```
 
+### Run the evaluation set:
 
+```
+bash
+python run_samples.py
+```
+
+### Run the UI locally:
+
+```
+bash
+streamlit run app.py
+```
+
+```
+| Metric | Result |
+|---|---|
+| Category accuracy | 6/7 (86%) |
+| Priority accuracy | 7/7 (100%) |
+| Escalation rate | 3/7 (43%) |
+| Critical misses | 0/2 |
+```
