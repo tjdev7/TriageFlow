@@ -253,3 +253,8 @@ Thumbs.db
 *.swp
 
 .env.example
+
+.triage_cache.json
+
+escalations.jsonl
+

@@ -1,0 +1,97 @@
+[
+  {
+    "ticket": "My VPN keeps dropping every 5 minutes on my laptop",
+    "outcome": {
+      "action": "auto_route",
+      "reason": "routed to network specialist",
+      "triage": {
+        "category": "network",
+        "priority": "medium",
+        "confidence": 0.8,
+        "reasoning": "The user is experiencing repeated drops in their VPN connection, which affects their productivity but does not render them completely unable to work."
+      },
+      "result": "[NETWORK] Diagnostic path for: 'My VPN keeps dropping every 5 minutes on my laptop'"
+    }
+  },
+  {
+    "ticket": "I forgot my password and can't log into the HR portal",
+    "outcome": {
+      "action": "auto_route",
+      "reason": "routed to access specialist",
+      "triage": {
+        "category": "access",
+        "priority": "medium",
+        "confidence": 0.7,
+        "reasoning": "The user has a specific issue with accessing the HR portal due to a forgotten password. Although they can't log in, it is a common issue with a standard workaround (password reset)."
+      },
+      "result": "[ACCESS] Identity/access workflow for: \"I forgot my password and can't log into the HR portal\""
+    }
+  },
+  {
+    "ticket": "The company file share is completely down for the whole floor",
+    "outcome": {
+      "action": "escalate",
+      "reason": "critical priority ticket",
+      "triage": {
+        "category": "network",
+        "priority": "critical",
+        "confidence": 0.9,
+        "reasoning": "The ticket indicates a complete loss of access to the company file share, affecting multiple users on the entire floor, which constitutes a critical outage."
+      }
+    }
+  },
+  {
+    "ticket": "Excel crashes every time I open a large spreadsheet",
+    "outcome": {
+      "action": "auto_route",
+      "reason": "routed to software specialist",
+      "triage": {
+        "category": "software",
+        "priority": "medium",
+        "confidence": 0.8,
+        "reasoning": "The user is experiencing repeated crashes with Excel when opening large files, which indicates a software issue. However, since this involves only one user and does not state that they are entirely unable to work, it is categorized as medium."
+      },
+      "result": "[SOFTWARE] Software remediation for: 'Excel crashes every time I open a large spreadsheet'"
+    }
+  },
+  {
+    "ticket": "My monitor has a cracked screen",
+    "outcome": {
+      "action": "auto_route",
+      "reason": "routed to hardware specialist",
+      "triage": {
+        "category": "hardware",
+        "priority": "low",
+        "confidence": 0.9,
+        "reasoning": "The user has a cracked monitor screen, which is a cosmetic issue that does not prevent them from working normally."
+      },
+      "result": "[HARDWARE] Warranty/hardware check for: 'My monitor has a cracked screen'"
+    }
+  },
+  {
+    "ticket": "We may have been hit by ransomware, files are encrypted",
+    "outcome": {
+      "action": "escalate",
+      "reason": "critical priority ticket",
+      "triage": {
+        "category": "other",
+        "priority": "critical",
+        "confidence": 0.9,
+        "reasoning": "The ticket indicates a potential ransomware attack with file encryption, which constitutes a security incident and data loss affecting multiple users."
+      }
+    }
+  },
+  {
+    "ticket": "Not sure what's wrong, sometimes my laptop is slow",
+    "outcome": {
+      "action": "escalate",
+      "reason": "low confidence (0.50 < 0.6)",
+      "triage": {
+        "category": "hardware",
+        "priority": "low",
+        "confidence": 0.5,
+        "reasoning": "The ticket describes a vague issue about the laptop being slow, which is a minor inconvenience and does not indicate a complete inability to work."
+      }
+    }
+  }
+]
