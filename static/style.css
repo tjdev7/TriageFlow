@@ -41,3 +41,25 @@
     font-size: 1.05rem;
   }
 }
+
+.demo-badge {
+  display: inline-block;
+  margin: 0.25rem 0 0.75rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #6b7280;
+  background: rgba(107, 114, 128, 0.12);
+}
+
+.app-footer {
+  font-size: 0.78rem;
+  color: #6b7280;
+  line-height: 1.6;
+  padding: 0.5rem 0 1rem;
+}
+
+.app-footer a {
+  color: inherit;
+}
