@@ -85,7 +85,7 @@
     "ticket": "Not sure what's wrong, sometimes my laptop is slow",
     "outcome": {
       "action": "escalate",
-      "reason": "low confidence (0.50 < 0.6)",
+      "reason": "low confidence",
       "triage": {
         "category": "hardware",
         "priority": "low",
